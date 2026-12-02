@@ -33,7 +33,7 @@ Create a workflow `.yml` file in your repositories `.github/workflows` directory
 
 ### Outputs
 
-* `tofu-outputs` - JSON formatted outputs from `tofu apply`
+The workflow has no outputs. To use an OpenTofu output value in a later job, read it from state in that job (for example, with `tofu output -raw <name>`) rather than passing it between jobs: passing outputs as JSON can reformat a secret's value so that GitHub no longer recognizes it to mask it.
 
 ## Example Workflow
 
