@@ -6,6 +6,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [v1.0.2] - 2026-12-01
+
+### Removed
+
+- The `tofu-outputs` output. It has been empty since v1.0.0, which stopped setting it by mistake. To use an output value in a later job, read it from OpenTofu state in that job instead.
+
 ## [v1.0.1] - 2026-11-23
 
 ### Changed
